@@ -42,19 +42,25 @@ body {
     top: 53%;
     left: 50%;
     transform: translate(-50%, -50%);
-	z-index: 5;
+    z-index: 5;
 }
 
-/* STORE IMAGES */
-.homepage img:not(.logo) {
+/* STORE CONTAINERS */
+.store {
     position: absolute;
+    height: auto;
+}
+
+.store-image {
+    display: block;
+    width: 100%;
     height: auto;
     object-fit: contain;
 }
 
 /* UP STORE */
 .up {
-    width: 500px !important;
+    width: 500px;
     top: -2%;
     left: 50%;
     transform: translateX(-50%);
@@ -62,33 +68,31 @@ body {
 
 /* UP RIGHT */
 .up-right {
-    width: 800px !important;
+    width: 800px;
     top: 0%;
     right: -1%;
 }
 
 /* DOWN RIGHT */
 .down-right {
-    width: 800px !important;
+    width: 800px;
     bottom: -2%;
     right: 8%;
 }
 
 /* UP LEFT */
 .up-left {
-    width: 950px !important;
-    top: 50;
+    width: 950px;
+    top: 50px;
     left: -5%;
 }
 
 /* DOWN LEFT */
 .down-left {
-    width: 1000px !important;
+    width: 1000px;
     bottom: -2%;
     left: -6%;
 }
-
-/* Checkpoint */
 
 /* RESTAURANT DOORS */
 .door {
