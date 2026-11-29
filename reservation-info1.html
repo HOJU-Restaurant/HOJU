@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reservation</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="reservation-info1style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background">
+        <img src="images/bg.jpg">
+    </div>
+
+    <a href="reserve1.html" class="home-button">
+        <img src="images/back.png">
+    </a>
+
+    <div class="reservation-container">
+
+        <h1>RESERVATION</h1>
+
+        <div class="form-box">
+
+            <div class="form-group">
+                <label>Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label>Contact No:</label>
+                <input type="tel" id="contact" placeholder="Enter your contact number">
+            </div>
+
+            <div class="form-group">
+                <label>Table to Reserve:</label>
+                <p id="selected-tables"></p>
+            </div>
+
+        </div>
+
+        <button type="button" class="confirm-button">Confirm</button>
+
+    </div>
+
+    <script>
+        const selected = JSON.parse(
+            sessionStorage.getItem("selectedTables") || "[]"
+        );
+
+        // DISPLAY SELECTED TABLES
+        document.getElementById("selected-tables").textContent =
+            selected.length > 0
+            ? selected.map(number => "Table " + number).join(", ")
+            : "No tables selected.";
+
+        // CONFIRM RESERVATION
+        document.querySelector(".confirm-button").addEventListener("click", function() {
+
+            const name = document.getElementById("name").value.trim();
+            const contact = document.getElementById("contact").value.trim();
+
+            if (selected.length === 0) {
+                alert("Please select a table first!");
+                return;
+            }
+
+            if (name === "") {
+                alert("Please enter your name!");
+                document.getElementById("name").focus();
+                return;
+            }
+
+            if (contact === "") {
+                alert("Please enter your contact number!");
+                document.getElementById("contact").focus();
+                return;
+            }
+
+            let confirmed = JSON.parse(
+                localStorage.getItem("confirmedReservations") || "[]"
+            );
+
+            const expirationTime = Date.now() + (5 * 60 * 1000);
+
+            selected.forEach(number => {
+
+                if (!confirmed.some(item => item.number === number)) {
+                    confirmed.push({
+                        number: number,
+                        name: name,
+                        contact: contact,
+                        expiresAt: expirationTime
+                    });
+                }
+
+            });
+
+            localStorage.setItem(
+                "confirmedReservations",
+                JSON.stringify(confirmed)
+            );
+
+            sessionStorage.removeItem("selectedTables");
+
+            alert("Your reservation has been confirmed!");
+
+            window.location.href = "reserve1.html";
+        });
+    </script>
+
+</body>
+</html>

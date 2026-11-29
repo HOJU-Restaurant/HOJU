@@ -1,0 +1,287 @@
+/* BACKGROUND */
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    z-index: -2;
+}
+
+.background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* HOME BUTTON */
+.home-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 10;
+}
+
+.home-button img {
+    width: 80px;
+    height: auto;
+    cursor: pointer;
+}
+
+.home-button {
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.home-button:hover {
+    transform: translateY(-8px) scale(1.1);
+}
+
+/* FLOWER DECORATION */
+.flower-container {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.flower {
+    position: absolute;
+    width: 2500px;
+    height: auto;
+    top: -320px;
+    left: -1240px;
+    object-fit: contain;
+}
+
+
+/* MENU */
+.menu-spread {
+    position: relative;
+    z-index: 1;
+}
+
+.first-page {
+    width: 700px;
+    position: relative;
+    padding-top: 20px;
+    margin-left: 30px;
+}
+
+
+/* MENU TITLE */
+h1 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    color: #8b408c;
+    font-size: 80px;
+    position: relative;
+    margin-bottom: 30px;
+    margin-left: 30px;
+}
+
+
+/* FOOD ITEM LAYOUT */
+.food-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0;
+    width: 100%;
+    margin-bottom: 150px;
+}
+
+
+/* FOOD IMAGES */
+.food-item img {
+    width: 280px;
+    height: 250px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+
+/* TOP FOOD IMAGE */
+.top-food img {
+    transform: scale(1.1);
+}
+
+
+/* BOTTOM FOOD IMAGE */
+.bottom-food img {
+    transform: scale(1);
+}
+
+
+/* SECOND FOOD ITEM */
+.bottom-food {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+
+/* FOOD TEXT */
+.food-text {
+    flex: none;
+    width: 400px;
+    min-width: 0;
+    text-align: center;
+    color: white;
+    transform: translate(-80px, -5px);
+}
+
+
+/* FOOD TITLES */
+.food-text h3 {
+    font-family: 'Mali', cursive;
+    font-weight: 800;
+    font-size: 28px;
+    color: white;
+    margin-bottom: 8px;
+    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.35);
+}
+
+
+/* FOOD DESCRIPTIONS */
+.food-text p {
+    font-family: 'Lora', serif;
+    font-weight: 500;
+    font-size: 20px;
+    color: #fff4dc;
+    line-height: 1.3;
+    margin: 0;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+
+/* MOVE TOP FOOD */
+.top-food {
+    transform: translate(100px, 10px);
+}
+
+
+/* TOP FOOD IMAGE POSITION */
+.top-food img {
+    position: relative;
+    left: -60px;
+    top: -20px;
+}
+
+
+/* BOTTOM FOOD IMAGE POSITION */
+.bottom-food img {
+    position: relative;
+    left: -60px;
+    top: -40px;
+}
+
+
+/* PAGE NAVIGATION */
+.page-navigation {
+    position: fixed;
+    bottom: 25px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 35px;
+    box-sizing: border-box;
+    z-index: 10;
+    pointer-events: none;
+}
+
+
+/* BEE BUTTONS */
+.previous-button,
+.next-button {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+/* PREVIOUS BEE POSITION */
+.previous-button {
+    transform: translate(730px, -5px);
+}
+
+/* BEE IMAGES */
+.previous-button img {
+    width: 150px;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+	transform: scaleX(-1);
+}
+
+.next-button img {
+    width: 150px;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+/* NEXT BEE POSITION */
+.next-button {
+    transform: translate(-450px, -270px);
+}
+
+
+/* HOVER EFFECT */
+.previous-button:hover img {
+    transform: scaleX(-1) scale(1.15);
+}
+
+.next-button:hover img {
+    transform: scale(1.15);
+}
+
+
+/* HIDE BUTTON WHEN UNNECESSARY */
+.previous-button.hidden,
+.next-button.hidden {
+    visibility: hidden;
+}
+
+/* RESERVE BUTTON */
+.reserve-button {
+    position: fixed;
+    bottom: 30px;
+    right: 25px;
+    width: 260px;
+    height: 65px;
+    background: white;
+    color: black;
+    border-radius: 50px;
+    text-decoration: none;
+    font-family: 'Silkscreen', cursive;
+font-size: 18px;
+    font-size: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 100;
+}
+
+/* RESERVE BUTTON HOVER */
+.reserve-button {
+    transition: transform 0.2s ease;
+}
+
+.reserve-button:hover {
+    transform: scale(1.1);
+}
+
+
+ 

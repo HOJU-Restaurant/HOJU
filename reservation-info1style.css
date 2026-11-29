@@ -1,0 +1,132 @@
+/* BACKGROUND */
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* HOME BUTTON */
+.home-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 60px;
+    height: 60px;
+    z-index: 1000;
+    display: block;
+}
+
+.home-button img {
+    width: 60px !important;
+    height: 60px !important;
+    object-fit: contain;
+    display: block;
+}
+
+.home-button {
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.home-button:hover {
+    transform: translateY(-8px) scale(1.1);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-image: url("images/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.reservation-container {
+    width: 42%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+h1 {
+    background: white;
+    border-radius: 60px;
+    padding: 15px;
+    text-align: center;
+    font-size: 45px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.form-box {
+    background: white;
+    border-radius: 55px;
+    padding: 45px;
+}
+
+.form-group {
+    margin-bottom: 45px;
+}
+
+.form-group:last-child {
+    margin-bottom: 0;
+}
+
+label {
+    display: block;
+    font-size: 30px;
+    font-style: italic;
+    margin-bottom: 12px;
+}
+
+input {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid black;
+    outline: none;
+    font-size: 23px;
+    padding: 8px;
+}
+
+#selected-tables {
+    font-size: 22px;
+    margin: 0;
+}
+
+.confirm-button {
+    background: white;
+    border: none;
+    border-radius: 60px;
+    padding: 20px;
+    font-size: 40px;
+    font-style: italic;
+    cursor: pointer;
+}
+
+/* CONFIRM BUTTON HOVER */
+.confirm-button {
+    transition: 0.3s ease;
+}
+
+.confirm-button:hover {
+    background: #2ecc71;
+    color: white;
+    transform: translateY(-7px) scale(1.03);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+}

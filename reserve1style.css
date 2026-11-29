@@ -1,0 +1,279 @@
+/* GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* BACKGROUND */
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* HOME BUTTON */
+.home-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 60px;
+    height: 60px;
+    z-index: 1000;
+    display: block;
+}
+
+.home-button img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    display: block;
+}
+
+.home-button {
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.home-button:hover {
+    transform: translateY(-8px) scale(1.1);
+}
+
+/* MAIN RESTAURANT LAYOUT */
+.reservation-layout {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2%;
+    padding: 25px 2%;
+}
+
+/* RESTAURANT IMAGE */
+.table-map {
+    position: relative;
+    width: 58%;
+    height: 600px;
+    flex-shrink: 0;
+}
+
+.floor-plan {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    object-fit: fill;
+}
+
+/* RIGHT PANEL */
+.availability {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-family: 'Silkscreen', cursive;
+    flex-shrink: 0;
+}
+
+/* RESERVED TITLE */
+.reserved-title {
+    background: white;
+    border-radius: 50px;
+    padding: 15px;
+    text-align: center;
+    font-size: 25px;
+}
+
+/* TABLE SECTIONS */
+.table-section {
+    background: white;
+    border-radius: 35px;
+    padding: 15px 20px;
+    width: 100%;
+    text-align: center;
+}
+
+/* SECTION HEADINGS */
+.table-section h1,
+.table-section h2 {
+    font-family: 'Silkscreen', cursive;
+    font-size: 20px;
+    margin: 8px 0 15px;
+}
+
+/* AVAILABLE TABLES */
+#available-list {
+    display: block;
+    width: 100%;
+    max-height: 120px;
+    overflow-y: auto;
+    font-size: 14px;
+    line-height: 2;
+    color: black;
+}
+
+/* SELECTED AND CONFIRMED TABLES */
+#reserved-list,
+#confirmed-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    max-height: 90px;
+    overflow-y: auto;
+    padding: 8px;
+    font-size: 14px;
+}
+
+/* SELECTED TABLE BUTTONS */
+.selected-table {
+    background: white;
+    border: 1px solid black;
+    border-radius: 25px;
+    padding: 8px 14px;
+    margin: 3px;
+    font-family: 'Silkscreen', cursive;
+    cursor: pointer;
+}
+
+.selected-table:hover {
+    background: #ffcccc;
+}
+
+/* CONFIRMED TABLE ITEMS */
+.confirmed-table {
+    background: white;
+    border: 1px solid black;
+    border-radius: 25px;
+    padding: 8px 14px;
+    font-family: 'Silkscreen', cursive;
+}
+
+/* SELECTED APPLES */
+.table.reserved {
+    display: none;
+}
+
+/* CONFIRMED APPLES */
+.table.confirmed {
+    opacity: 0.35;
+    filter: grayscale(100%);
+    cursor: not-allowed;
+}
+
+/* APPLE MARKERS */
+.table {
+    position: absolute;
+    width: 6%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.table img {
+    width: 100%;
+    display: block;
+}
+
+/* APPLE TABLE POSITIONS */
+.t1 { top: 16%; left: 75%; }
+.t2 { top: 16%; left: 66.4%; }
+.t3 { top: 16%; left: 57.8%; }
+.t4 { top: 16%; left: 49.2%; }
+.t5 { top: 8%; left: 28%; }
+.t6 { top: 20%; left: 28%; }
+.t7 { top: 32.5%; left: 26.5%; }
+.t8 { top: 38.3%; left: 37.4%; }
+.t9 { top: 38.3%; left: 45%; }
+.t10 { top: 33.3%; left: 56%; }
+.t11 { top: 33.3%; left: 65%; }
+.t12 { top: 37.5%; left: 75.2%; }
+.t13 { top: 64%; left: 75.3%; }
+.t14 { top: 64%; left: 64.6%; }
+.t15 { top: 64%; left: 56.1%; }
+.t16 { top: 64%; left: 45.5%; }
+.t17 { top: 64%; left: 36.8%; }
+.t18 { top: 64%; left: 26%; }
+.t19 { top: 76.5%; left: 26%; }
+.t20 { top: 76.5%; left: 36.9%; }
+.t21 { top: 76.5%; left: 45.5%; }
+.t22 { top: 76.5%; left: 56.2%; }
+.t23 { top: 76.5%; left: 64.6%; }
+.t24 { top: 76.5%; left: 75.3%; }
+
+/* RESERVE BUTTON */
+.reserve-button {
+    display: block;
+    width: 100%;
+    background: white;
+    color: black !important;
+    border: none;
+    border-radius: 50px;
+    padding: 18px;
+    margin-top: 5px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 23px;
+    font-family: 'Silkscreen', cursive;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* NO TABLE SELECTED */
+.reserve-button.no-selection:hover {
+    background: #e74c3c !important;
+    color: white !important;
+    transform: translateY(-7px) scale(1.03);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.25);
+}
+
+/* TABLE SELECTED */
+.reserve-button.has-selection:hover {
+    background: #2ecc71 !important;
+    color: white !important;
+    transform: translateY(-7px) scale(1.03);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.25);
+}
+
+/* SMALLER SCREENS */
+@media (max-width: 750px) {
+    .reservation-layout {
+        flex-direction: column;
+        height: auto;
+        padding: 90px 5% 30px;
+    }
+
+    .table-map {
+        width: 100%;
+        height: 400px;
+    }
+
+    .availability {
+        width: 100%;
+    }
+}
+
+.table {
+    transition: transform 0.3s ease;
+}
+
+.table:hover {
+    transform: translateY(-10px) scale(1.08);
+}
