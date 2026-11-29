@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Up Store Menu</title>
+    <meta charset="utf-8">
+
+    <link rel="stylesheet" href="up-rightstyle.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="background">
+        <img src="images/bg3.jpg">
+    </div>
+
+    <!-- HOME BUTTON -->
+    <a href="web.html" class="home-button">
+        <img src="images/back.png">
+    </a>
+
+    <!-- BOOK -->
+    <div class="book-container">
+
+        <img src="images/book.png" class="book">
+
+        <!-- FIRST MENU SPREAD -->
+        <div class="menu-spread active" id="page1">
+
+            <!-- LEFT PAGE: MAINS -->
+            <div class="left-page">
+
+                <h1>Mains</h1>
+
+                <div class="food-item">
+                    <img src="images/creamy_herb_bread_bowl.png">
+
+                    <div class="food-text">
+                        <h3>Creamy Herb Bread Bowl</h3>
+                        <p>
+                            Round artisan bread, creamy vegetable soup,
+                            spinach, carrots, herbs, sliced bread.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="food-item">
+                    <div class="food-text">
+                        <h3>Ham & Bacon Pinwheel Wrap</h3>
+                        <p>
+                            Tortilla, ham, bacon, lettuce,
+                            cream cheese or mayo.
+                        </p>
+                    </div>
+
+                    <img src="images/ham&bacon_pinwheel_wrap.png">
+                </div>
+
+            </div>
+
+            <!-- RIGHT PAGE: SIDES -->
+            <div class="right-page">
+
+                <h1>Sides</h1>
+
+                <div class="food-item">
+                    <img src="images/wild_forest_mushroom.png">
+
+                    <div class="food-text">
+                        <h3>Wild Forest Mushrooms</h3>
+                        <p>
+                            Red mushrooms, white mushroom stems,
+                            fresh green leaves.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="food-item">
+                    <div class="food-text">
+                        <h3>Garden Veggie Sticks</h3>
+                        <p>
+                            Carrot sticks, celery sticks,
+                            cucumber sticks (or zucchini),
+                            ranch or yogurt dip.
+                        </p>
+                    </div>
+
+                    <img src="images/garden_beggie_sticks.png">
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SECOND MENU SPREAD -->
+        <div class="menu-spread" id="page2">
+
+            <!-- LEFT PAGE -->
+            <div class="left-page">
+
+                <h1>Desserts</h1>
+
+                <div class="food-item">
+                    <img src="images/ladybug_berry_tart.png">
+
+                    <div class="food-text">
+                        <h3>Ladybug Berry Tart</h3>
+                        <p>
+                            Tart crust, vanilla custard, strawberries, strawberry glaze, mint leaf.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="food-item">
+                    <div class="food-text">
+                        <h3>Golden Orchard Delight</h3>
+                        <p>Pineapple, green grapes, mint leaves.
+                        </p>
+                    </div>
+
+                    <img src="images/golden_orchard_delight.png">
+                </div>
+
+			
+            </div>
+
+            <!-- RIGHT PAGE -->
+            <div class="right-page">
+
+                <h1>Drinks</h1>
+
+                 <div class="food-item">
+                    <img src="images/pine_mint_tea.png">
+
+                    <div class="food-text">
+                        <h3>Vine Mint Tea</h3>
+                        <p>Brewed green tea, mint leaves, honey, lemon.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="food-item">
+                    <div class="food-text">
+                        <h3>Winter Berry Herbal Tea</h3>
+                        <p>Blackberries, raspberries, mint leaves, herbal tea, honey.
+                        </p>
+                    </div>
+
+                    <img src="images/winter_berry_herbal_tea.png">
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CLICKABLE BOOK EDGES -->
+        <button class="page-turn previous"
+                onclick="previousPage()"
+                aria-label="Previous page">
+        </button>
+
+        <button class="page-turn next"
+                onclick="nextPage()"
+                aria-label="Next page">
+        </button>
+
+    </div>
+
+
+    <!-- PAGE TURNING SCRIPT -->
+    <script>
+
+        let currentPage = 1;
+        const totalPages = 2;
+
+        function showPage() {
+
+            document.querySelectorAll(".menu-spread").forEach(page => {
+                page.classList.remove("active");
+            });
+
+            document.getElementById("page" + currentPage)
+                .classList.add("active");
+
+        }
+
+        function nextPage() {
+
+            if (currentPage < totalPages) {
+                currentPage++;
+                showPage();
+            }
+
+        }
+
+        function previousPage() {
+
+            if (currentPage > 1) {
+                currentPage--;
+                showPage();
+            }
+
+        }
+
+    </script>
+	
+	<a href="reserve2.html" class="reserve-button">
+    Reserve....
+</a>
+
+</body>
+</html>

@@ -1,0 +1,212 @@
+/* BACKGROUND */
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* HOME BUTTON */
+.home-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 60px;
+    height: 60px;
+    z-index: 1000;
+    display: block;
+}
+
+.home-button img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    display: block;
+}
+
+.home-button {
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.home-button:hover {
+    transform: translateY(-8px) scale(1.1);
+}
+
+
+.book-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.book {
+    width: 100%;
+    height: auto;
+    display: block;
+    transform: translate(80px, -30px);
+}
+
+.book-container {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.book {
+    width: 90%;
+    height: auto;
+    display: block;
+}
+
+.left-page {
+    position: absolute;
+    top: 8%;
+    width: 35%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.right-page {
+    position: absolute;
+    top: 5%;
+    width: 35%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.left-page {
+    left: 21%;
+}
+
+.right-page {
+    right: 21.5%;
+}
+
+/* FOOD ITEMS */
+.food-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    height: 42%;
+    text-align: center;
+}
+
+/* FOOD IMAGES */
+.food-item img {
+    width: 30%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* FOOD NAME AND DESCRIPTION */
+.food-text {
+    width: 28%;
+}
+
+.food-item h3 {
+    font-size: 25px;
+    text-decoration: underline;
+    margin: 5px 0;
+}
+
+.food-item p {
+    font-size: 19px;
+    margin: 5px 0;
+    line-height: 1.5;
+}
+
+.left-page h1,
+.right-page h1 {
+    font-size: 65px;
+}
+
+/* MENU SPREADS */
+.menu-spread {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    display: none;
+}
+
+.menu-spread.active {
+    display: block;
+}
+
+/* NEXT BUTTON */
+.page-turn.next {
+    position: absolute;
+    top: 10%;
+    right: 20%;
+    width: 7%;
+    height: 70%;
+	transform: rotate(-5deg);
+	background: transparent;
+	  border: none;
+    cursor: pointer;
+}
+
+/* PREVIOUS BUTTON */
+.page-turn.previous {
+    position: absolute;
+    top: 15%;
+    left: 20%;
+    width: 7%;
+    height: 70%;
+	background: transparent;
+	  border: none;
+    cursor: pointer;
+}
+
+.reserve-button {
+    position: fixed;
+    bottom: 3%;
+    right: 2%;
+
+    background-color: white;
+    color: black;
+
+    padding: 12px 35px;
+    border-radius: 30px;
+
+    font-family: 'UnifrakturMaguntia';
+    font-size: 40px;
+    text-decoration: none;
+
+    z-index: 100;
+}
+
+.reserve-button:hover {
+    background-color: #eeeeee;
+}
+
+/* RESERVE BUTTON HOVER */
+.reserve-button {
+    transition: transform 0.2s ease;
+}
+
+.reserve-button:hover {
+    transform: scale(1.1);
+}

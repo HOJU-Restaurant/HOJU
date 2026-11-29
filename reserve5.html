@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reservation</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="reserve5style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@400;700&family=Irish+Grover&family=Knewave&family=Kranky&family=Unkempt:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+ <div class="background">
+        <img src="images/bg6.jpg">
+    </div>
+
+<a href="up-left.html" class="home-button">
+    <img src="images/back.png">
+</a>
+
+
+<div class="reservation-layout">
+
+    <!-- RESTAURANT FLOOR PLAN -->
+   <div class="table-map">
+
+    <img src="images/restaurant.png" class="floor-plan">
+
+    <button class="table t1" data-table="1"><img src="images/cloude.png"></button>
+    <button class="table t2" data-table="2"><img src="images/cloude.png"></button>
+	 <button class="table t3" data-table="3"><img src="images/cloude.png"></button>
+    <button class="table t4" data-table="4"><img src="images/cloude.png"></button>
+	 <button class="table t5" data-table="5"><img src="images/cloude.png"></button>
+    <button class="table t6" data-table="6"><img src="images/cloude.png"></button>
+    <button class="table t7" data-table="7"><img src="images/cloude.png"></button> 
+	<button class="table t8" data-table="8"><img src="images/cloude.png"></button>
+	<button class="table t9" data-table="9"><img src="images/cloude.png"></button>
+    <button class="table t10" data-table="10"><img src="images/cloude.png"></button>
+    <button class="table t11" data-table="11"><img src="images/cloude.png"></button> 
+	<button class="table t12" data-table="12"><img src="images/cloude.png"></button>
+
+</div> <!-- TABLE-MAP -->
+
+    <div class="availability">
+
+    <div class="reserved-title">
+        Reserve Table
+    </div>
+
+    <div class="table-section">
+        <h1>AVAILABLE</h1>
+        <div id="available-list"></div>
+    </div>
+
+    <div class="table-section">
+        <h2>SELECTED TABLE(S)</h2>
+        <div id="reserved-list">No tables selected.</div>
+    </div>
+
+    <div class="table-section">
+        <h2>RESERVED/OCCUPIED TABLES</h2>
+        <div id="confirmed-list">No reserved tables.</div>
+    </div>
+
+    <a href="reservation-info5.html" class="reserve-button">
+        RESERVE A TABLE
+    </a>
+
+</div>
+
+<script src="reserve5script.js"></script>
+</body>
+</html>

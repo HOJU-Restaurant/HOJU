@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* BACKGROUND */
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* HOMEPAGE */
+.homepage {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+
+/* LOGO */
+.logo {
+    position: absolute;
+    width: 750px;
+    top: 53%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+	z-index: 5;
+}
+
+/* STORE IMAGES */
+.homepage img:not(.logo) {
+    position: absolute;
+    height: auto;
+    object-fit: contain;
+}
+
+/* UP STORE */
+.up {
+    width: 500px !important;
+    top: -2%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* UP RIGHT */
+.up-right {
+    width: 800px !important;
+    top: 0%;
+    right: -1%;
+}
+
+/* DOWN RIGHT */
+.down-right {
+    width: 800px !important;
+    bottom: -2%;
+    right: 8%;
+}
+
+/* UP LEFT */
+.up-left {
+    width: 950px !important;
+    top: 50;
+    left: -5%;
+}
+
+/* DOWN LEFT */
+.down-left {
+    width: 1000px !important;
+    bottom: -2%;
+    left: -6%;
+}
+
+/* Checkpoint */
+
+/* RESTAURANT DOORS */
+.door {
+    position: absolute;
+    display: block;
+    z-index: 20;
+    transition: transform 0.3s ease;
+}
+
+.door img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* POP-UP EFFECT */
+.door:hover {
+    transform: translateY(-10px) scale(1.1);
+}
+
+/* TOP CENTER STORE */
+.door-up {
+    top: 18.3%;
+    left: 53.1%;
+    width: 4.5%;
+    height: 9%;
+}
+
+/* TOP RIGHT STORE */
+.door-up-right {
+    top: 33%;
+    left: 78%;
+    width: 7%;
+    height: 17%;
+}
+
+/* BOTTOM RIGHT STORE */
+.door-down-right {
+    top: 73.2%;
+    left: 59.7%;
+    width: 6.5%;
+    height: 16%;
+}
+
+/* TOP LEFT STORE */
+.door-up-left {
+    top: 32.2%;
+    left: 25.7%;
+    width: 6%;
+    height: 15%;
+}
+
+/* BOTTOM LEFT STORE */
+.door-down-left {
+    top: 63.6%;
+    left: 25.2%;
+    width: 8%;
+    height: 15%;
+}

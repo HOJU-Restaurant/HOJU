@@ -1,0 +1,199 @@
+/* =========================
+   ORIGINAL BACKGROUND
+========================= */
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    z-index: -2;
+}
+
+.background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================
+   SUN DECORATION
+========================= */
+.sun {
+    position: fixed;
+
+    width: 2800px;       /* SUN SIZE */
+    height: auto;
+
+    left: -1000px;        /* LEFT / RIGHT */
+    top: -860px;         /* UP / DOWN */
+
+    z-index: 0;
+    pointer-events: none;
+}
+
+
+/* =========================
+   BACK BUTTON
+========================= */
+.home-button {
+    position: fixed;
+    top: 30px;
+    left: 35px;
+    z-index: 10;
+}
+
+.home-button img {
+    width: 55px;
+    height: auto;
+}
+
+.home-button {
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.home-button:hover {
+    transform: translateY(-8px) scale(1.1);
+}
+
+/* =========================
+   MENU PAGES
+========================= */
+.menu-page {
+    position: relative;
+    width: 900px;
+    margin-left: 50px;
+    margin-top: 90px;
+    z-index: 1;
+}
+
+
+/* =========================
+   MENU TITLE
+========================= */
+.menu-page h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 100px;
+    color: #271607;
+    margin: 0 0 80px 50px;
+}
+
+
+/* =========================
+   FOOD ITEM
+========================= */
+.food-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 800px;
+    margin-bottom: 15px;
+}
+
+
+/* SECOND FOOD
+   IMAGE RIGHT, TEXT LEFT
+========================= */
+.food-two {
+    flex-direction: row-reverse;
+}
+
+
+/* =========================
+   FOOD IMAGE
+========================= */
+.food-item img {
+    width: 450px;      /* IMAGE WIDTH */
+    height: 250px;     /* IMAGE HEIGHT */
+    object-fit: contain;
+    display: block;
+}
+
+
+/* =========================
+   FOOD TEXT
+========================= */
+.food-info {
+    width: 500px;      /* TEXT WIDTH */
+   font-family: 'Cormorant Garamond', serif;
+    color: #160c04;
+    text-align: center;
+}
+
+
+/* FOOD NAME */
+.food-info h2 {
+    font-size: 38px;
+    margin: 0 0 5px;
+	font-weight: 2300;
+}
+
+
+/* FOOD DESCRIPTION */
+.food-info p {
+    font-size: 35px;
+    line-height: 1.15;
+    margin: 0;
+	font-weight: 600;
+}
+
+
+/* INVISIBLE PAGE BUTTON */
+.page-button {
+    position: fixed;
+
+    right: 360px;
+    bottom: 460px;
+
+    width: 600px;
+    height: 110px;
+
+    background: transparent;
+    border: none;
+    opacity: 0;
+
+    cursor: pointer;
+    z-index: 999;
+}
+
+.reserve-button {
+    position: fixed;
+    bottom: 3%;
+    right: 2%;
+
+    background-color: white;
+    color: black;
+
+    padding: 12px 35px;
+    border-radius: 30px;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    text-decoration: none;
+
+    z-index: 100;
+}
+
+.reserve-button:hover {
+    background-color: #eeeeee;
+}
+
+/* RESERVE BUTTON HOVER */
+.reserve-button {
+    transition: transform 0.2s ease;
+}
+
+.reserve-button:hover {
+    transform: scale(1.1);
+}
+
+.home-button {
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.home-button:hover {
+    transform: translateY(-8px) scale(1.1);
+}
